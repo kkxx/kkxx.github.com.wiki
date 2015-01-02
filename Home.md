@@ -19,10 +19,13 @@
 # 2015年计划：
 > My goal for 2015 is to accomplish the goals of 2014 which I should have done in 2013 because I made a
   promise in 2012 & planned in 2011
+
 ## 多运动，保持健康
+
 1. 戒酒,一直在戒，却也一直在喝
 2. 天气暖和了骑车去上班
 3. 天气太热，如果不骑车，在楼下跑步半小时以上
+
 ## 学习英语
 必须提高一个档次，最终能达到“熟练掌握”，借用[老码农教你学英语](http://blog.jobbole.com/45296/)
 中的定义如下：
@@ -38,17 +41,23 @@
 
 ## 学习Python
 这是自己在2013年就定下的目标，虽然也写过很多脚本，但是总觉得自己还没有入门，计划2015年：
+
 1. 看完《Learning Python, Fourth Edition》
 2. 完成几个开源的python项目
+
 ## 深入C++
 虽然自己在C++的世界里面已经摸爬滚打了好多年，现在自己好像走入了一个停滞不前的阶段，没有什么突破，计划2015年：
+
 1. 从头再来，看完《C++ Primer, 5th Edition》
 2. 学习完《The C++ Standard Literary a Tutainal Relerence》上下册
 3. 学习完《Inside the C++ Object Model》
 4. 学习完《 Effective C++系列》
+
 ## 深入学习Linux
 争取在Linux上有更加深入的认识
+
 1. 看完《Professional Linux Kernel Architecture》
+
 ## 考驾照
 ## 回成都。。。
 
